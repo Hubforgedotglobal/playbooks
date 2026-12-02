@@ -12,13 +12,13 @@ Every programme is a bet that one thing will lead to another. A theory of change
 
 2. **Paths That Fit:** A six-step method, from the change you want to a theory that fits how your programme works.
 
-3. **The Atlas:** Thirty-two theories of change, drawn and annotated, to learn from and borrow.
+3. **The Atlas:** Thirty-two theories of change, drawn and annotated, organised by eight patterns.
 
 4. **Debates:** Eight arguments that shape the field, with both sides and the author’s reading.
 
-5. **New Paths:** Living theories, systems and power, and a fit test for any theory.
+5. **New Paths:** Living theories, systems, power and place, and a fit test for any theory.
 
-6. **Library and Tools:** A reading guide, templates, worksheets and a glossary from A to Z.
+6. **The Library:** A reading library of 53 works, thirteen templates, worksheets and a glossary from A to Z.
 
 ## Read or choose an edition
 
