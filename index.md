@@ -44,3 +44,7 @@ Trace 24 lives and 67 ideas through the history of monitoring, evaluation and le
 
 - [Read the web edition](https://playbooks.hubforgeglobal.com/giants-of-evidence/)
 - [View or download the 606-page B5 PDF](https://playbooks.hubforgeglobal.com/giants-of-evidence/giants-of-evidence-international-edition-b5.pdf)
+
+## If, Then, Because: The A to Z of Theory of Change
+Build a theory of change that explains why. Read the complete free book by Shashidhar S A, explore 32 designs and eight debates, or choose Kindle and paperback editions.
+[Explore the book](https://playbooks.hubforgeglobal.com/if-then-because/)

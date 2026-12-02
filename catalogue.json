@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "origin": "https://playbooks.hubforgeglobal.com/",
+  "titles": [
+    {
+      "slug": "designing-dashboards",
+      "title": "Designing Dashboards with AI",
+      "schemaTitle": "Designing Dashboards with AI",
+      "order": 1,
+      "reader": "designing-dashboards/",
+      "pages": ["designing-dashboards/index.html"],
+      "overview": "designing-dashboards/index.md",
+      "description": "Design dashboards that help people act. Learn the six-stage DESIGN framework, practise with exercises, and download the free 27-page HubForge playbook.",
+      "topics": "dashboards ai",
+      "topicLabels": "Dashboards|AI workflows",
+      "resources": ["designing-dashboards/playbook.pdf"],
+      "social": {
+        "image": "assets/social/designing-dashboards.png",
+        "color": "#ffde59",
+        "lines": ["Designing", "Dashboards", "with AI"],
+        "coverLines": ["Designing", "Dashboards", "with AI"],
+        "subtitle": "A practical six-stage DESIGN framework",
+        "label": "27-PAGE PDF  /  WEB PLAYBOOK"
+      }
+    },
+    {
+      "slug": "claude-dashboards",
+      "title": "Claude Dashboard Playbook",
+      "schemaTitle": "Claude Dashboard Playbook",
+      "order": 2,
+      "reader": "claude-dashboards/",
+      "pages": ["claude-dashboards/index.html"],
+      "overview": "claude-dashboards/index.md",
+      "description": "Build evidence dashboards with Claude. Use prompts, connect data, trace numbers to their sources, and download the free 12-page HubForge playbook.",
+      "topics": "dashboards ai",
+      "topicLabels": "Dashboards|AI workflows",
+      "resources": ["claude-dashboards/playbook.pdf"],
+      "social": {
+        "image": "assets/social/claude-dashboards.png",
+        "color": "#cb6ce6",
+        "lines": ["Claude", "Dashboard", "Playbook"],
+        "coverLines": ["Claude", "Dashboard", "Playbook"],
+        "subtitle": "Build dashboards with evidence you can trace",
+        "label": "12-PAGE PDF  /  WEB PLAYBOOK"
+      }
+    },
+    {
+      "slug": "designing-surveys-and-forms",
+      "title": "Designing Surveys and Forms with AI",
+      "schemaTitle": "Designing Surveys and Forms with AI",
+      "order": 3,
+      "reader": "designing-surveys-and-forms/",
+      "pages": ["designing-surveys-and-forms/index.html", "designing-surveys-and-forms/workbook/index.html"],
+      "overview": "designing-surveys-and-forms/index.md",
+      "description": "Design better monitoring forms and evaluation surveys with the SURVEY method. Free playbook, companion workbook, cheat sheet, and XLSForm templates from HubForge.",
+      "topics": "surveys ai",
+      "topicLabels": "Surveys & forms|AI workflows",
+      "resources": ["designing-surveys-and-forms/playbook.pdf", "designing-surveys-and-forms/workbook.pdf", "designing-surveys-and-forms/cheat-sheet.pdf", "designing-surveys-and-forms/downloads/home-visit-xlsform.xlsx", "designing-surveys-and-forms/downloads/household-survey-xlsform.xlsx"],
+      "social": {
+        "image": "assets/social/designing-surveys-and-forms.png",
+        "color": "#7ed957",
+        "lines": ["Designing", "Surveys and Forms", "with AI"],
+        "coverLines": ["Designing", "Surveys & Forms", "with AI"],
+        "subtitle": "Better questions. More useful answers. The SURVEY method.",
+        "label": "37-PAGE PLAYBOOK  /  WORKBOOK + XLSFORM TEMPLATES"
+      }
+    },
+    {
+      "slug": "consulting-in-me-with-ai",
+      "title": "Consulting in M&E with AI",
+      "schemaTitle": "Consulting in Monitoring & Evaluation with AI",
+      "order": 4,
+      "reader": "consulting-in-me-with-ai/",
+      "pages": ["consulting-in-me-with-ai/index.html"],
+      "overview": "consulting-in-me-with-ai/index.md",
+      "description": "Build your M&E consulting practice with the seven-stage CONSULT method. Free 60-page playbook, 36 templates, hands-on tools, and a 94-page consulting toolkit.",
+      "topics": "consulting ai",
+      "topicLabels": "Consulting|AI workflows",
+      "resources": ["consulting-in-me-with-ai/playbook.pdf", "consulting-in-me-with-ai/template-pack.pdf", "consulting-in-me-with-ai/consulting-toolkit.pdf", "consulting-in-me-with-ai/cheat-sheet.pdf"],
+      "social": {
+        "image": "assets/social/consulting-in-me-with-ai.png",
+        "color": "#5fb7f0",
+        "lines": ["Consulting in", "M&E with AI"],
+        "coverLines": ["Consulting", "in M&E", "with AI"],
+        "subtitle": "Win the right work. Deliver evidence clients can use.",
+        "label": "60-PAGE PLAYBOOK  /  36 TEMPLATES  /  CONSULT METHOD"
+      }
+    },
+    {
+      "slug": "giants-of-evidence",
+      "title": "Giants of Evidence",
+      "schemaTitle": "Giants of Evidence",
+      "order": 5,
+      "reader": "giants-of-evidence/",
+      "pages": ["giants-of-evidence/index.html"],
+      "overview": "giants-of-evidence/index.md",
+      "description": "Meet 24 people and explore 67 big ideas that shaped monitoring, evaluation and learning. A free, 606-page international edition, with the question at the heart of the field: how would we know?",
+      "topics": "mel monitoring evaluation evidence learning history people",
+      "topicLabels": "MEL history|Evidence|People and ideas",
+      "resources": ["giants-of-evidence/giants-of-evidence-international-edition-b5.pdf"],
+      "social": {
+        "image": "assets/social/giants-of-evidence.png",
+        "color": "#5fb7f0",
+        "lines": ["Giants", "of Evidence"],
+        "coverLines": ["Giants", "of Evidence"],
+        "subtitle": "24 people. 67 ideas. One shared question.",
+        "label": "606-PAGE INTERNATIONAL EDITION  /  MEL HISTORY"
+      }
+    },
+    {
+      "slug": "if-then-because",
+      "title": "If, Then, Because",
+      "schemaTitle": "If, Then, Because: The A to Z of Theory of Change",
+      "order": 6,
+      "reader": "if-then-because/",
+      "pages": ["if-then-because/index.html"],
+      "overview": "if-then-because/index.md",
+      "description": "Build a theory of change that explains why. Read the complete free book by Shashidhar S A, explore 32 designs and eight debates, or choose Kindle and paperback editions.",
+      "topics": "theory-of-change programme-design evaluation",
+      "topicLabels": "Theory of change|Programme design|Evaluation",
+      "resources": ["if-then-because/if-then-because.pdf"],
+      "isbn": "9798147850909",
+      "purchaseLinks": {
+        "kindle": "https://www.amazon.in/dp/B0HRSHVTP6",
+        "paperback": "https://www.amazon.com/dp/B0HTG1KGQP/ref=tmm_pap_swatch_0"
+      },
+      "social": {
+        "image": "assets/social/if-then-because.png",
+        "color": "#74312f",
+        "lines": ["If, Then,", "Because"],
+        "coverLines": ["If, Then,", "Because"],
+        "subtitle": "The A to Z of Theory of Change",
+        "label": "FREE COMPLETE BOOK / KINDLE + PAPERBACK"
+      }
+    }
+  ]
+}
