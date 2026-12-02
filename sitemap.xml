@@ -1,51 +1,31 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/designing-dashboards/</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/claude-dashboards/</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/designing-dashboards/playbook.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/claude-dashboards/playbook.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/workbook/</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/playbook.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/workbook.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/cheat-sheet.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/playbook.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/template-pack.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/consulting-toolkit.pdf</loc>
-  </url>
-  <url>
-    <loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/cheat-sheet.pdf</loc>
-  </url>
+  <url><loc>https://playbooks.hubforgeglobal.com/</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/index.md</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-dashboards/</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-dashboards/index.md</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-dashboards/playbook.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/claude-dashboards/</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/claude-dashboards/index.md</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/claude-dashboards/playbook.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/workbook/</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/index.md</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/playbook.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/workbook.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/cheat-sheet.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/downloads/home-visit-xlsform.xlsx</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/designing-surveys-and-forms/downloads/household-survey-xlsform.xlsx</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/index.md</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/playbook.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/template-pack.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/consulting-toolkit.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/consulting-in-me-with-ai/cheat-sheet.pdf</loc></url>
   <url><loc>https://playbooks.hubforgeglobal.com/giants-of-evidence/</loc></url>
   <url><loc>https://playbooks.hubforgeglobal.com/giants-of-evidence/index.md</loc></url>
   <url><loc>https://playbooks.hubforgeglobal.com/giants-of-evidence/giants-of-evidence-international-edition-b5.pdf</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/if-then-because/</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/if-then-because/index.md</loc></url>
+  <url><loc>https://playbooks.hubforgeglobal.com/if-then-because/if-then-because.pdf</loc></url>
 </urlset>

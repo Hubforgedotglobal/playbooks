@@ -2,7 +2,7 @@
 
 > Free HubForge playbooks about dashboard design, surveys and forms, AI-assisted workflows, and evidence-based decisions. Each title has a readable web version and a downloadable PDF.
 
-Published by HubForge Global Impact Network Foundation. The library currently contains five playbooks. These are educational resources, not a dashboard-hosting service.
+Published by HubForge Global Impact Network Foundation. A growing library of free playbooks and books. These are educational resources, not a dashboard-hosting service.
 
 ## Library
 
@@ -45,3 +45,5 @@ Published by HubForge Global Impact Network Foundation. The library currently co
 - [Web edition](https://playbooks.hubforgeglobal.com/giants-of-evidence/): A 606-page history of the people and ideas that shaped MEL.
 - [Plain-text overview](https://playbooks.hubforgeglobal.com/giants-of-evidence/index.md): Seven idea families, nine decades, and 24 stories from the evidence field.
 - [International PDF edition](https://playbooks.hubforgeglobal.com/giants-of-evidence/giants-of-evidence-international-edition-b5.pdf): 606 pages, B5.
+
+- [If, Then, Because: The A to Z of Theory of Change](https://playbooks.hubforgeglobal.com/if-then-because/index.md): Complete free PDF; six-step method, 32 annotated theories of change, eight debates, templates and worksheets. Optional Kindle and black-and-white paperback links.
