@@ -2,7 +2,7 @@
 
 By Shashidhar S A. ISBN-13: 9798147850909.
 
-Build a theory of change that explains why. Read the complete free book by Shashidhar S A, explore 32 designs and eight debates, or choose Kindle and paperback editions.
+Build a theory of change that explains why. Read the complete free book, explore 32 annotated designs and eight debates, and use its 41-poster companion.
 
 Every programme is a bet that one thing will lead to another. A theory of change says why.
 
@@ -19,6 +19,14 @@ Every programme is a bet that one thing will lead to another. A theory of change
 5. **New Paths:** Living theories, systems, power and place, and a fit test for any theory.
 
 6. **The Library:** A reading library of 53 works, thirteen templates, worksheets and a glossary from A to Z.
+
+## Free poster companion
+
+The 47-page *If, Then, Because: The Poster Book* contains 41 standalone posters: six maps of the book’s parts, nineteen practical posters, eight debates, and eight common theory shapes.
+
+- [View the free poster book](https://playbooks.hubforgeglobal.com/if-then-because/if-then-because-poster-book.pdf)
+
+- [Download the poster book PDF](https://playbooks.hubforgeglobal.com/if-then-because/if-then-because-poster-book.pdf)
 
 ## Read or choose an edition
 

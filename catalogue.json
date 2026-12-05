@@ -115,10 +115,13 @@
       "reader": "if-then-because/",
       "pages": ["if-then-because/index.html"],
       "overview": "if-then-because/index.md",
-      "description": "Build a theory of change that explains why. Read the complete free book by Shashidhar S A, explore 32 designs and eight debates, or choose Kindle and paperback editions.",
+      "description": "Build a theory of change that explains why. Read the complete free book, explore 32 annotated designs and eight debates, and use its 41-poster companion.",
       "topics": "theory-of-change programme-design evaluation",
       "topicLabels": "Theory of change|Programme design|Evaluation",
-      "resources": ["if-then-because/if-then-because.pdf"],
+      "resources": [
+        "if-then-because/if-then-because.pdf",
+        "if-then-because/if-then-because-poster-book.pdf"
+      ],
       "isbn": "9798147850909",
       "purchaseLinks": {
         "kindle": "https://www.amazon.in/dp/B0HRSHVTP6",
