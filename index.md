@@ -48,3 +48,8 @@ Trace 24 lives and 67 ideas through the history of monitoring, evaluation and le
 ## If, Then, Because: The A to Z of Theory of Change
 Build a theory of change that explains why. Read the complete free book by Shashidhar S A, explore 32 designs and eight debates, or choose Kindle and paperback editions.
 [Explore the book](https://playbooks.hubforgeglobal.com/if-then-because/)
+
+## If, Then, Because: The A to Z of Theory of Change
+Build a theory of change that explains why. Read the complete free book, explore 32 annotated designs and eight debates, and use its 41-poster companion.
+[Explore the book](https://playbooks.hubforgeglobal.com/if-then-because/)
+[Free 41-poster companion](https://playbooks.hubforgeglobal.com/if-then-because/if-then-because-poster-book.pdf)
