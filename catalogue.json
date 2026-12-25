@@ -135,6 +135,27 @@
         "subtitle": "The A to Z of Theory of Change",
         "label": "FREE COMPLETE BOOK / KINDLE + PAPERBACK"
       }
+    },
+    {
+      "slug": "the-last-why",
+      "title": "The Last Why",
+      "schemaTitle": "The Last Why: How to Think from First Principles, in Evidence, Work and Life",
+      "order": 7,
+      "reader": "the-last-why/",
+      "pages": ["the-last-why/index.html"],
+      "overview": "the-last-why/index.md",
+      "description": "Think from first principles about evidence and MEAL. A free 548-page book with ten principles, a practical method and examples for programmes, systems and everyday life.",
+      "topics": "first-principles evidence monitoring evaluation accountability learning systems",
+      "topicLabels": "First principles|Evidence and MEAL|Systems",
+      "resources": ["the-last-why/the-last-why.pdf"],
+      "social": {
+        "image": "assets/social/the-last-why.png",
+        "color": "#d8ae4c",
+        "lines": ["The Last", "Why"],
+        "coverLines": ["The Last Why"],
+        "subtitle": "First principles for evidence, work and life",
+        "label": "548-PAGE FREE BOOK / MEAL AND SYSTEMS"
+      }
     }
   ]
 }
