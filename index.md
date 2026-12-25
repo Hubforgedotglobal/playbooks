@@ -53,3 +53,8 @@ Build a theory of change that explains why. Read the complete free book by Shash
 Build a theory of change that explains why. Read the complete free book, explore 32 annotated designs and eight debates, and use its 41-poster companion.
 [Explore the book](https://playbooks.hubforgeglobal.com/if-then-because/)
 [Free 41-poster companion](https://playbooks.hubforgeglobal.com/if-then-because/if-then-because-poster-book.pdf)
+
+## The Last Why: How to Think from First Principles, in Evidence, Work and Life
+Think from first principles about evidence and MEAL. A free 548-page book by Shashidhar S A with ten principles, a practical method and 24 methods in an atlas.
+[Explore the book](https://playbooks.hubforgeglobal.com/the-last-why/)
+[View or download the PDF](https://playbooks.hubforgeglobal.com/the-last-why/the-last-why.pdf)
