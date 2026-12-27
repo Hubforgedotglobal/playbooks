@@ -19,3 +19,18 @@
 /* Library homepage: full endorsed logo, stays full on phones */
 .pb-home .pb-lib{height:40px}
 @media (max-width:640px){.pb-home img.pb-lib{display:block!important;height:34px}.pb-home .pb-lib~.pb-icon{display:none}}
+/* Smallest phones: keep reader headers and sample toolbars inside the screen. */
+@media (max-width:360px){
+  .playbook-nav.wrap{gap:4px!important;width:calc(100% - 16px)!important;padding-inline:0!important}
+  .playbook-nav .pb-rule,.playbook-nav .pb-home~.brand{display:none!important}
+  .playbook-nav .library-back{padding-inline:6px!important;font-size:12px!important;white-space:nowrap}
+  .mock-bar{flex-wrap:wrap}
+}
+@media (max-width:360px){
+  .exs2,.steps4{grid-template-columns:minmax(0,1fr)!important}
+  .exs2>*,.steps4>*,.stepper>*{min-width:0}
+}
+@media (max-width:360px){
+  .ex2{grid-template-columns:minmax(0,1fr)!important;padding-inline:14px!important}
+  .ex2 .big{flex-wrap:wrap}
+}
