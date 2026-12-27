@@ -58,3 +58,8 @@ Build a theory of change that explains why. Read the complete free book, explore
 Think from first principles about evidence and MEAL. A free 548-page book by Shashidhar S A with ten principles, a practical method and 24 methods in an atlas.
 [Explore the book](https://playbooks.hubforgeglobal.com/the-last-why/)
 [View or download the PDF](https://playbooks.hubforgeglobal.com/the-last-why/the-last-why.pdf)
+
+## Frames That Fit: Designing Logical Frameworks for Every Way Programmes Work
+A free 381-page book by Shashidhar S A with 14 operating models, 9 logframe architectures and 37 templates and layouts.
+[Explore the book](https://playbooks.hubforgeglobal.com/frames-that-fit/)
+[View or download the PDF](https://playbooks.hubforgeglobal.com/frames-that-fit/frames-that-fit.pdf)

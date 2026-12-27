@@ -90,7 +90,7 @@
       "slug": "giants-of-evidence",
       "title": "Giants of Evidence",
       "schemaTitle": "Giants of Evidence",
-      "order": 5,
+      "order": 6,
       "reader": "giants-of-evidence/",
       "pages": ["giants-of-evidence/index.html"],
       "overview": "giants-of-evidence/index.md",
@@ -111,7 +111,7 @@
       "slug": "if-then-because",
       "title": "If, Then, Because",
       "schemaTitle": "If, Then, Because: The A to Z of Theory of Change",
-      "order": 6,
+      "order": 7,
       "reader": "if-then-because/",
       "pages": ["if-then-because/index.html"],
       "overview": "if-then-because/index.md",
@@ -140,7 +140,7 @@
       "slug": "the-last-why",
       "title": "The Last Why",
       "schemaTitle": "The Last Why: How to Think from First Principles, in Evidence, Work and Life",
-      "order": 7,
+      "order": 8,
       "reader": "the-last-why/",
       "pages": ["the-last-why/index.html"],
       "overview": "the-last-why/index.md",
@@ -155,6 +155,27 @@
         "coverLines": ["The Last Why"],
         "subtitle": "First principles for evidence, work and life",
         "label": "548-PAGE FREE BOOK / MEAL AND SYSTEMS"
+      }
+    },
+    {
+      "slug": "frames-that-fit",
+      "title": "Frames That Fit",
+      "schemaTitle": "Frames That Fit: Designing Logical Frameworks for Every Way Programmes Work",
+      "order": 5,
+      "reader": "frames-that-fit/",
+      "pages": ["frames-that-fit/index.html"],
+      "overview": "frames-that-fit/index.md",
+      "description": "Design a logical framework that fits how your programme works. A free 381-page book with 14 operating models, 9 logframe architectures and 37 templates and layouts.",
+      "topics": "logframe programme-design monitoring evaluation",
+      "topicLabels": "Logframes|Programme design|Evaluation",
+      "resources": ["frames-that-fit/frames-that-fit.pdf"],
+      "social": {
+        "image": "assets/social/frames-that-fit.png",
+        "color": "#13335c",
+        "lines": ["Frames", "That Fit"],
+        "coverLines": ["Frames", "That Fit"],
+        "subtitle": "Logical frameworks for every way programmes work",
+        "label": "381-PAGE FREE BOOK / 37 TEMPLATES"
       }
     }
   ]

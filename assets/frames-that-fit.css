@@ -1,0 +1,12 @@
+/* Frames That Fit: colours on the shared book layout, and its library card. */
+.frames-page { --last-why-ink:#13335c; --last-why-gold:#e8a33a; }
+.book[data-slug="frames-that-fit"] .book-visual { background:#e4ebf3; }
+.book[data-slug="frames-that-fit"] .book-visual::before,
+.book[data-slug="frames-that-fit"] .book-visual::after { display:none; }
+.book[data-slug="frames-that-fit"] .meta-mark { background:#d9654a; }
+.book[data-slug="frames-that-fit"] .art-word { max-width:52%; color:#13335c; }
+.book[data-slug="frames-that-fit"] .frames-card-cover {
+  position:absolute; right:10px; bottom:7px; width:36%; height:calc(100% - 15px);
+  object-fit:contain; object-position:center bottom;
+  filter:drop-shadow(3px 4px 5px rgb(19 51 92 / 25%));
+}
