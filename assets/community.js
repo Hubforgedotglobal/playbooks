@@ -5,7 +5,7 @@
   const apiBase = typeof API_SETTING === "string" && API_SETTING.trim()
     ? API_SETTING.trim().replace(/\/+$/, "")
     : (!libraryHost ? location.origin : "");
-  const slugs = ["designing-dashboards","claude-dashboards","designing-surveys-and-forms","consulting-in-me-with-ai","giants-of-evidence","if-then-because","the-last-why","frames-that-fit"];
+  const slugs = ["designing-dashboards","claude-dashboards","designing-surveys-and-forms","consulting-in-me-with-ai","giants-of-evidence","if-then-because","the-last-why","frames-that-fit","telltale"];
   const $ = (selector, root=document) => root.querySelector(selector);
   const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
   const slug = document.body.dataset.communitySlug || ($("[data-community-slug]") || {}).dataset?.communitySlug || "";
@@ -72,8 +72,21 @@
     }
     return sessionPromise;
   }
+  // Everything read so far: library visits plus book views. A service that does not
+  // yet count library visits still gives an honest total from its book views.
+  function renderTotal() {
+    const slot = $("[data-hf-total]");
+    if (!slot) return;
+    const total = Number.isFinite(state.data.totalViews) ? state.data.totalViews
+      : state.data.playbooks.reduce((sum,item) => sum + (Number.isFinite(item.views) ? item.views : 0),0);
+    if (!total) return;
+    $("strong",slot).textContent = new Intl.NumberFormat().format(total);
+    $("span",slot).textContent = total === 1 ? " view so far" : " views so far";
+    slot.hidden = false;
+  }
   function renderStats() {
     if (!state.data || !Array.isArray(state.data.playbooks)) return;
+    renderTotal();
     state.data.playbooks.forEach(item => {
       if (!slugs.includes(item.slug)) return;
       const slot = $(`[data-hf-stats="${item.slug}"]`);
@@ -302,7 +315,8 @@
     });
   }
   function trackEvents() {
-    if (!slug || !slugs.includes(slug) || !apiBase) return;
+    const page = slug || ($("[data-hf-total]") ? "library" : "");
+    if (!apiBase || (page !== "library" && !slugs.includes(page))) return;
     let elapsed = 0, last = 0, done = false, frame = 0;
     const tick = now => {
       frame = 0;
@@ -311,8 +325,10 @@
       last = now;
       if (elapsed >= 8000) {
         done = true;
-        if (!state.data?.playbooks?.some(book => book.slug === slug)) return;
-        request("/events",{method:"POST",authorized:true,body:JSON.stringify({playbook:slug,kind:"view"}),keepalive:true})
+        const supported = page === "library" ? Number.isFinite(state.data?.totalViews)
+          : state.data?.playbooks?.some(book => book.slug === page);
+        if (!supported) return;
+        request("/events",{method:"POST",authorized:true,body:JSON.stringify({playbook:page,kind:"view"}),keepalive:true})
           .catch(() => {});
       } else frame = requestAnimationFrame(tick);
     };

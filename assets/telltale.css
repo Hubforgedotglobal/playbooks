@@ -1,0 +1,12 @@
+/* Telltale: colours on the shared book layout, and its library card. */
+.telltale-page { --last-why-ink:#14304a; --last-why-gold:#e8a04a; }
+.book[data-slug="telltale"] .book-visual { background:#e3eaf1; }
+.book[data-slug="telltale"] .book-visual::before,
+.book[data-slug="telltale"] .book-visual::after { display:none; }
+.book[data-slug="telltale"] .meta-mark { background:#c8372d; }
+.book[data-slug="telltale"] .art-word { max-width:52%; color:#14304a; }
+.book[data-slug="telltale"] .telltale-card-cover {
+  position:absolute; right:10px; bottom:7px; width:36%; height:calc(100% - 15px);
+  object-fit:contain; object-position:center bottom;
+  filter:drop-shadow(3px 4px 5px rgb(20 48 74 / 25%));
+}

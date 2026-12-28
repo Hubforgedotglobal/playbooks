@@ -23,7 +23,7 @@ body.lib2 .stage-title { margin:18px 0 12px; color:#fff; font:800 clamp(24px,3.2
 .stage-actions>* { display:inline-flex; align-items:center; justify-content:center; min-width:46px; min-height:46px; padding:0 20px; border:1px solid rgb(255 255 255 / 30%); border-radius:999px; background:rgb(255 255 255 / 7%); color:#fff; font:750 14px/1 var(--body); text-decoration:none; cursor:pointer; }
 .stage-actions .stage-open { border-color:var(--accent); background:var(--accent); color:#0b0a15; }
 .stage-actions .stage-prev,.stage-actions .stage-next { padding:0; font-size:26px; }
-.stage-problems { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; max-width:980px; margin:20px auto 0; }
+.stage-problems { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; max-width:1140px; margin:20px auto 0; }
 .stage-chip { display:inline-flex; align-items:center; min-height:44px; padding:6px 16px; border:1px solid rgb(255 255 255 / 20%); border-radius:999px; color:#e4e2f0; font:650 14px/1.3 var(--body); text-decoration:none; }
 .stage-chip:hover { border-color:#fff; }
 .stage-chip[aria-current="true"] { border-color:#fff; background:#fff; color:#0b0a15; }
@@ -158,3 +158,6 @@ body.lib2 .books.is-compact { grid-auto-rows:max-content; }
   .stage-problems { order:2; margin-top:16px; }
   .stage-jumps { order:3; }
 }
+.stage-total { margin:10px 0 0; color:#e4e2f0; font:600 14px/1.3 var(--body); }
+.stage-total strong { color:#fff; font:800 22px/1 var(--display); }
+.stage-total[hidden] { display:none; }
