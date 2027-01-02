@@ -280,11 +280,16 @@
         "telltale/index.html"
       ],
       "overview": "telltale/index.md",
-      "description": "How indicators work, how people cheat with them and how to make an honest one. A free 302-page book with true stories and a workbench of tools to copy.",
+      "description": "How indicators work, how people cheat with them and how to make an honest one. Free as a handbook, a novel or a teacher’s book.",
       "topics": "indicators monitoring evaluation measurement",
       "topicLabels": "Indicators|Measurement|Evaluation",
       "resources": [
-        "telltale/telltale.pdf"
+        "telltale/telltale.pdf",
+        "telltale/telltale-novel.pdf",
+        "telltale/telltale-teachers-book.pdf",
+        "telltale/telltale-tools-to-print.pdf",
+        "telltale/telltale-pictures-for-teaching.pdf",
+        "telltale/telltale-toolkit.xlsx"
       ],
       "social": {
         "image": "assets/social/telltale.png",
@@ -296,7 +301,7 @@
           "Telltale"
         ],
         "subtitle": "The secret lives of indicators",
-        "label": "302-PAGE FREE BOOK / MAKER'S EDITION"
+        "label": "FREE BOOK / THREE EDITIONS"
       }
     }
   ]

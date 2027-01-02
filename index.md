@@ -65,6 +65,6 @@ A free 381-page book by Shashidhar S A with 14 operating models, 9 logframe arch
 [View or download the PDF](https://playbooks.hubforgeglobal.com/frames-that-fit/frames-that-fit.pdf)
 
 ## Telltale: The Secret Lives of Indicators, and How to Make an Honest One
-How indicators work, how people cheat with them and how to make an honest one. A free 302-page book with true stories and a workbench of tools to copy.
+How indicators work, how people cheat with them and how to make an honest one. Free as a handbook, a novel or a teacher’s book.
 [Explore the book](https://playbooks.hubforgeglobal.com/telltale/)
-[View or download the PDF](https://playbooks.hubforgeglobal.com/telltale/telltale.pdf)
+[View or download the Maker’s Edition PDF](https://playbooks.hubforgeglobal.com/telltale/telltale.pdf)
