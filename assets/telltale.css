@@ -10,3 +10,12 @@
   object-fit:contain; object-position:center bottom;
   filter:drop-shadow(3px 4px 5px rgb(20 48 74 / 25%));
 }
+
+.telltale-editions, .telltale-tools { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.telltale-edition, .telltale-tools article { display:flex; flex-direction:column; padding:24px; background:#fff; border:1px solid #d9dee5; border-radius:12px; }
+.telltale-edition img { width:100%; max-width:240px; height:auto; align-self:center; aspect-ratio:605/863; margin-bottom:20px; box-shadow:0 8px 20px rgb(20 48 74 / 22%); }
+.telltale-edition h3, .telltale-tools h3 { margin:0 0 8px; }
+.telltale-edition .last-why-actions, .telltale-tools .last-why-actions { margin-top:auto; flex-wrap:wrap; gap:10px; }
+.telltale-page [id="editions"], .telltale-page [id="tools"] { scroll-margin-top:24px; }
+@media (max-width:960px) { .telltale-editions, .telltale-tools { grid-template-columns:1fr; } }
+.telltale-edition .last-why-file-note, .telltale-tools .last-why-file-note { margin-bottom:14px; }
